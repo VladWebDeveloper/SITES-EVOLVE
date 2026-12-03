@@ -57,7 +57,7 @@ export default function InternationalMarketPage({market}:{market:InternationalMa
    </div>
   </section>
   <section className="international-cta">
-   <div className="container international-cta-inner"><div><span className="international-eyebrow">SITES EVOLVE / INTERNATIONAL PROJECTS</span><h2>Tell us what you&apos;re building.</h2><p>Share your goals and requirements. We&apos;ll discuss a realistic scope and a tailored estimate.</p><Link className="international-button international-button-primary" href={"/en/quote?ref=international-"+market}>Request a quote <ArrowUpRight size={17}/></Link></div><div className="international-other-market"><span>ALSO WORKING INTERNATIONALLY</span><Link href={"/en/markets/"+related}>{m.related}<ArrowUpRight size={18}/></Link><Link href="/en/contact">Contact the studio directly <ArrowUpRight size={18}/></Link></div></div>
+   <div className="container international-cta-inner"><div><span className="international-eyebrow">SITES EVOLVE / INTERNATIONAL PROJECTS</span><h2>Tell us what you&apos;re building.</h2><p>Share your goals and requirements. We&apos;ll discuss a realistic scope and a tailored estimate.</p><Link className="international-button international-button-primary" href={"/en/quote?ref=international-"+market}>Request a quote <ArrowUpRight size={17}/></Link></div><div className="international-other-market"><span>ALSO WORKING INTERNATIONALLY</span><Link href={"/en/markets/"+related}>{m.related}<ArrowUpRight size={18}/></Link>{market!=="eu"&&<Link href="/en/markets/eu">Web development for European businesses <ArrowUpRight size={18}/></Link>}<Link href="/en/contact">Contact the studio directly <ArrowUpRight size={18}/></Link></div></div>
   </section>
  </div>;
 }
