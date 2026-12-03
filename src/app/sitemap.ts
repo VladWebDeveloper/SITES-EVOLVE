@@ -17,7 +17,7 @@ const runwayImages=[
  absoluteUrl("/vlad-serbusco-emirates-fashion-week-dubai.jpg")
 ];
 export default async function sitemap():Promise<MetadataRoute.Sitemap>{
- const paths=["","about","founder","fashion-model","services","work","process","journal","pricing","quote","consultation","contact","privacy","terms","builder","demo","academy","audit","status","privacy-center","referrals",
+ const paths=["","about","founder","fashion-model","services","work","process","journal","pricing","quote","consultation","contact","privacy","terms","builder","demo","academy","audit","status","privacy-center","referrals","partnerships",
  ...academyGuides.map(g=>"academy/"+g.slug),
  ...services.en.map(s=>"services/"+s.id),
  ...works.en.map(w=>"work/"+w.id),
