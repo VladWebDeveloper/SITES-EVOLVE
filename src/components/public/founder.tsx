@@ -9,7 +9,7 @@ const profile={
  ro:{
   over:"DIN SPATELE SITES EVOLVE",hello:"Salut, sunt Vlad.",headline:"Tehnologie cu viziune.",intro:"Sunt Vlad Serbușco, fondatorul și CEO-ul SITES EVOLVE și fashion model la ADI Academy. Îmbin antreprenoriatul, tehnologia și creativitatea.",
   focus:"Web development · Design · AI",projects:"Fashion Model — ADI Academy",ph:"Spațiu rezervat pentru fotografia fondatorului",caption:"VLAD / SITES EVOLVE",cta:"Descoperă povestea",position:"FOUNDER · ENTREPRENEUR · TECHNOLOGY & CREATIVITY",
-  story:"Sunt Vlad Serbușco, fondatorul și CEO-ul SITES EVOLVE. Construiesc experiențe digitale care îmbină designul cu tehnologia și strategia de business. Sunt și fashion model la ADI Academy, cu apariții pe podium în Cluj și Dubai. Studiez Business & Administration și mă implic activ în leadership.",
+  story:"Sunt Vlad Serbușco, antreprenor independent înregistrat oficial în Republica Moldova din 2 decembrie 2026, fondatorul și CEO-ul SITES EVOLVE. Construiesc experiențe digitale care îmbină designul cu tehnologia și strategia de business. Sunt și fashion model la ADI Academy, cu apariții pe podium în Cluj și Dubai. Studiez Business & Administration și mă implic activ în leadership.",
   approachTitle:"Ce mă motivează",approach:"Produse care arată excelent, funcționează intuitiv și au un scop clar pentru cei care le folosesc.",
   workTitle:"Proiect finalizat",work:"Descoperă proiectele de dezvoltare web din portofoliul SITES EVOLVE.",
   futureTitle:"Viziunea mea",future:"Un studio în care designul premium, software-ul și automatizările inteligente lucrează împreună."
@@ -17,7 +17,7 @@ const profile={
  en:{
   over:"BEHIND SITES EVOLVE",hello:"Hi, I'm Vlad.",headline:"Technology with vision.",intro:"I'm Vlad Serbușco, Founder & CEO of SITES EVOLVE and a fashion model at ADI Academy. I bring together entrepreneurship, technology and creativity.",
   focus:"Web development · Design · AI",projects:"Fashion Model — ADI Academy",ph:"Reserved for the founder's future portrait",caption:"VLAD / SITES EVOLVE",cta:"Meet the founder",position:"FOUNDER · ENTREPRENEUR · TECHNOLOGY & CREATIVITY",
-  story:"I'm Vlad Serbușco, Founder & CEO of SITES EVOLVE. I build digital experiences at the intersection of design, technology and business. I am also a fashion model at ADI Academy, with runway appearances in Cluj and Dubai. I study Business & Administration and remain active in student leadership.",
+  story:"I'm Vlad Serbușco, an independent entrepreneur officially registered in the Republic of Moldova since 2 December 2026, and Founder & CEO of SITES EVOLVE. I build digital experiences at the intersection of design, technology and business. I am also a fashion model at ADI Academy, with runway appearances in Cluj and Dubai. I study Business & Administration and remain active in student leadership.",
   approachTitle:"What drives me",approach:"Experiences that look exceptional, feel intuitive and solve a real problem for the people using them.",
   workTitle:"Completed work",work:"Explore the website projects featured in the SITES EVOLVE portfolio.",
   futureTitle:"My vision",future:"A studio where premium design, software and intelligent automation work together."
@@ -25,7 +25,7 @@ const profile={
  ru:{
   over:"КТО СТОИТ ЗА SITES EVOLVE",hello:"Привет, я Влад.",headline:"Технологии с идеей.",intro:"Я Влад Сербушко, основатель и CEO SITES EVOLVE и fashion model в ADI Academy. Объединяю предпринимательство, технологии и творчество.",
   focus:"Веб-разработка · Дизайн · ИИ",projects:"Fashion Model — ADI Academy",ph:"Место для будущего портрета основателя",caption:"VLAD / SITES EVOLVE",cta:"Моя история",position:"FOUNDER · ENTREPRENEUR · TECHNOLOGY & CREATIVITY",
-  story:"Я Влад Сербушко, основатель и CEO SITES EVOLVE. Создаю цифровые продукты, объединяя дизайн, технологии и бизнес. Я также fashion model в ADI Academy, участвовал в показах в Клуже и Дубае, изучаю Business & Administration и развиваюсь в лидерстве.",
+  story:"Я Влад Сербушко, независимый предприниматель, официально зарегистрированный в Республике Молдова с 2 декабря 2026 года, основатель и CEO SITES EVOLVE. Создаю цифровые продукты, объединяя дизайн, технологии и бизнес. Я также fashion model в ADI Academy, участвовал в показах в Клуже и Дубае, изучаю Business & Administration и развиваюсь в лидерстве.",
   approachTitle:"Что меня вдохновляет",approach:"Продукты, которые выглядят впечатляюще, работают интуитивно и решают реальные задачи.",
   workTitle:"Готовый проект",work:"Посмотрите проекты веб-разработки в портфолио SITES EVOLVE.",
   futureTitle:"Моё видение",future:"Студия, где премиальный дизайн, разработка и умная автоматизация дополняют друг друга."
@@ -60,9 +60,9 @@ export function FounderSpotlight({locale}:{locale:Locale}){
  </div></section>;
 }
 const details={
- ro:{byline:"Founder & CEO · Fashion Model at ADI Academy",title:"Experiență & implicare",subtitle:"Domenii diferite. Aceeași dorință de a construi și evolua.",education:"Studiez Business & Administration",vision:"Viziunea mea",quote:"Tehnologia nu trebuie doar să rezolve probleme. Trebuie să creeze oportunități.",summary:"Prin SITES EVOLVE ajut afacerile să transforme ideile în soluții digitale utile, memorabile și durabile.",work:"Explorează proiectele",roles:[["SITES EVOLVE","Fondator & CEO","Website-uri, produse digitale și inovație."],["ADI Academy","Fashion Model","Fashion, imagine personală și creativitate."],["Senatul Studențesc","Vicepreședinte","Leadership și inițiative pentru comunitate."]]},
- en:{byline:"Founder & CEO · Fashion Model at ADI Academy",title:"Experience & involvement",subtitle:"Different fields. One drive to create and evolve.",education:"Studying Business & Administration",vision:"My vision",quote:"Technology should not only solve problems. It should create opportunities.",summary:"Through SITES EVOLVE, I help businesses turn ambitious ideas into useful, memorable and lasting digital experiences.",work:"Explore the work",roles:[["SITES EVOLVE","Founder & CEO","Websites, digital products and innovation."],["ADI Academy","Fashion Model","Fashion, personal presentation and creativity."],["Student Senate","Vice President","Leadership and community initiatives."]]},
- ru:{byline:"Founder & CEO · Fashion Model at ADI Academy",title:"Опыт и деятельность",subtitle:"Разные направления. Одно стремление — создавать и развиваться.",education:"Изучаю Business & Administration",vision:"Моё видение",quote:"Технологии должны не только решать проблемы, но и открывать новые возможности.",summary:"Через SITES EVOLVE помогаю компаниям превращать идеи в полезные и запоминающиеся цифровые решения.",work:"Посмотреть проекты",roles:[["SITES EVOLVE","Основатель & CEO","Сайты, цифровые продукты и инновации."],["ADI Academy","Fashion Model","Мода, имидж и творческое развитие."],["Студенческий сенат","Вице-президент","Лидерство и общественные инициативы."]]}
+ ro:{byline:"Antreprenor independent · Founder & CEO · Fashion Model at ADI Academy",title:"Experiență & implicare",subtitle:"Domenii diferite. Aceeași dorință de a construi și evolua.",education:"Studiez Business & Administration",vision:"Viziunea mea",quote:"Tehnologia nu trebuie doar să rezolve probleme. Trebuie să creeze oportunități.",summary:"Prin SITES EVOLVE ajut afacerile să transforme ideile în soluții digitale utile, memorabile și durabile.",work:"Explorează proiectele",roles:[["SITES EVOLVE","Fondator & CEO","Website-uri, produse digitale și inovație."],["ADI Academy","Fashion Model","Fashion, imagine personală și creativitate."],["Senatul Studențesc","Vicepreședinte","Leadership și inițiative pentru comunitate."]]},
+ en:{byline:"Independent entrepreneur · Founder & CEO · Fashion Model at ADI Academy",title:"Experience & involvement",subtitle:"Different fields. One drive to create and evolve.",education:"Studying Business & Administration",vision:"My vision",quote:"Technology should not only solve problems. It should create opportunities.",summary:"Through SITES EVOLVE, I help businesses turn ambitious ideas into useful, memorable and lasting digital experiences.",work:"Explore the work",roles:[["SITES EVOLVE","Founder & CEO","Websites, digital products and innovation."],["ADI Academy","Fashion Model","Fashion, personal presentation and creativity."],["Student Senate","Vice President","Leadership and community initiatives."]]},
+ ru:{byline:"Независимый предприниматель · Founder & CEO · Fashion Model at ADI Academy",title:"Опыт и деятельность",subtitle:"Разные направления. Одно стремление — создавать и развиваться.",education:"Изучаю Business & Administration",vision:"Моё видение",quote:"Технологии должны не только решать проблемы, но и открывать новые возможности.",summary:"Через SITES EVOLVE помогаю компаниям превращать идеи в полезные и запоминающиеся цифровые решения.",work:"Посмотреть проекты",roles:[["SITES EVOLVE","Основатель & CEO","Сайты, цифровые продукты и инновации."],["ADI Academy","Fashion Model","Мода, имидж и творческое развитие."],["Студенческий сенат","Вице-президент","Лидерство и общественные инициативы."]]}
 } as const;
 export function FounderProfile({locale}:{locale:Locale}){
  const t=profile[locale],d=details[locale];
@@ -72,7 +72,7 @@ export function FounderProfile({locale}:{locale:Locale}){
    <FounderPortrait locale={locale} large/>
    <div className="evolve-founder-profile-copy">
     <span className="future-eyebrow"><span className="future-eyebrow-dot"/>{t.position}</span>
-    <h2>{t.hello}<br/><em>{t.headline}</em></h2>
+    <h2>{locale==="ru"?"Влад Сербушко":"Vlad Serbușco"}<br/><em>{t.headline}</em></h2>
     <p className="evolve-founder-tagline">{d.byline}</p>
     <p className="evolve-founder-story">{t.story}</p>
     <div className="evolve-founder-education"><GraduationCap size={20} aria-hidden="true"/>{d.education}</div>
@@ -104,7 +104,7 @@ const publicBio={
  ro:{
   eyebrow:"VLAD SERBUȘCO / PROFIL PROFESIONAL",
   title:"Antreprenoriat. Leadership. Tehnologie.",
-  bio:"Vlad Serbușco este fondatorul SITES EVOLVE, un studio independent de dezvoltare web din Chișinău. Studiază Business și Administrare la ASEM și este implicat în reprezentarea studenților în calitate de vicepreședinte al Senatului Studențesc. Interesele sale profesionale reunesc dezvoltarea web, soluțiile digitale pentru afaceri, leadershipul și creativitatea.",
+  bio:"Vlad Serbușco este antreprenor independent înregistrat în Republica Moldova și fondatorul și CEO-ul SITES EVOLVE, un studio de dezvoltare web din Chișinău. Studiază Business și Administrare la ASEM și este implicat în reprezentarea studenților în calitate de vicepreședinte al Senatului Studențesc. Interesele sale profesionale reunesc dezvoltarea web, soluțiile digitale pentru afaceri, leadershipul și creativitatea.",
   media:"Pentru invitații la discuții, colaborări și solicitări de presă, puteți contacta studioul prin email.",
   reading:"Articole și reflecții semnate de Vlad",
   articles:["De ce am început SITES EVOLVE în timp ce studiez business","Ce m-a învățat leadershipul studențesc despre proiecte"]
@@ -112,7 +112,7 @@ const publicBio={
  en:{
   eyebrow:"VLAD SERBUȘCO / PROFESSIONAL PROFILE",
   title:"Entrepreneurship. Leadership. Technology.",
-  bio:"Vlad Serbușco is the founder of SITES EVOLVE, an independent web development studio based in Chișinău, Moldova. He studies Business Administration at ASEM and serves as Vice President of the ASEM Student Senate. His professional interests include web development, practical digital solutions for businesses, student leadership and creative work.",
+  bio:"Vlad Serbușco is a registered independent entrepreneur in Moldova and Founder & CEO of SITES EVOLVE, a web development studio based in Chișinău. He studies Business Administration at ASEM and serves as Vice President of the ASEM Student Senate. His professional interests include web development, practical digital solutions for businesses, student leadership and creative work.",
   media:"For interviews, speaking invitations or professional collaborations, contact the studio by email.",
   reading:"Writing and perspectives by Vlad",
   articles:["Why I started SITES EVOLVE while studying business","What student leadership taught me about building projects"]
@@ -120,7 +120,7 @@ const publicBio={
  ru:{
   eyebrow:"ВЛАД СЕРБУШКО / ПРОФЕССИОНАЛЬНЫЙ ПРОФИЛЬ",
   title:"Предпринимательство. Лидерство. Технологии.",
-  bio:"Влад Сербушко — основатель SITES EVOLVE, независимой веб-студии в Кишинёве, Молдова. Он изучает бизнес и администрирование в ASEM и занимает должность вице-президента Студенческого сената ASEM. Его профессиональные интересы — веб-разработка, цифровые решения для бизнеса, студенческое лидерство и творчество.",
+  bio:"Влад Сербушко — зарегистрированный независимый предприниматель в Молдове, основатель и CEO веб-студии SITES EVOLVE в Кишинёве. Он изучает бизнес и администрирование в ASEM и занимает должность вице-президента Студенческого сената ASEM. Его профессиональные интересы — веб-разработка, цифровые решения для бизнеса, студенческое лидерство и творчество.",
   media:"По вопросам интервью, выступлений и профессионального сотрудничества можно связаться со студией по электронной почте.",
   reading:"Публикации и размышления Влада",
   articles:["Почему я основал SITES EVOLVE во время учёбы","Чему студенческое лидерство научило меня в работе над проектами"]
