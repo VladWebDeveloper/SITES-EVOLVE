@@ -196,12 +196,20 @@ export async function setInvoiceStatus(form:FormData){
   throw new Error("This is a simulated invoice. Choose PAID (simulation), not real PAID.");
  if(!simulated && status==="SIMULATED_PAID")
   throw new Error("Only test records can use simulated payment status.");
- if(!simulated && ["ISSUED","PAID","OVERDUE"].includes(status) && !process.env.BILLING_LEGAL_NAME)
+ if(!simulated && ["ISSUED","PAID","OVERDUE"].includes(status) && (!process.env.BILLING_LEGAL_NAME||!process.env.BILLING_IDNO))
   throw new Error("Legal billing identity is not configured. Set it up before marking a real invoice as issued or paid.");
+ let receiptDate:Date|undefined;
+ if(!simulated&&status==="PAID"&&invoice.status!=="PAID"){
+  const raw=String(form.get("receiptDate")||"");
+  const date=new Date(raw+"T12:00:00+02:00");
+  if(form.get("bankConfirmed")!=="on"||!/^\d{4}-\d{2}-\d{2}$/.test(raw)||!Number.isFinite(date.getTime())||date>new Date()&&raw!==new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Chisinau",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()))throw new Error("Payment confirmation required: enter the actual bank receipt date and confirm the receipt.");
+  if(date.toISOString().slice(0,10)!==raw)throw new Error("Payment confirmation required: invalid receipt date.");
+  receiptDate=date;
+ }
  await db.invoice.update({where:{id:invoiceId},data:{
   status,
   issuedAt:status==="ISSUED"?new Date():status==="DRAFT"||status==="SIMULATED_PAID"?null:undefined,
-  paidAt:status==="PAID"?new Date():status==="DRAFT"||status==="SIMULATED_PAID"?null:undefined
+  paidAt:status==="PAID"?receiptDate:status==="DRAFT"||status==="SIMULATED_PAID"?null:undefined
  }});
  await log(actor.id,"STATUS_"+status,"Invoice",invoiceId);refresh();
 }
@@ -212,7 +220,7 @@ export async function saveInvoiceStatus(_previous:{ok:boolean;message:string},fo
   return {ok:true,message:"Status saved."};
  }catch(e){
   const msg=e instanceof Error?e.message:"";
-  const expected=["Invoice not found.","This is a simulated invoice.","Only test records","Legal billing identity"];
+  const expected=["Invoice not found.","This is a simulated invoice.","Only test records","Legal billing identity","Payment confirmation required"];
   if(expected.some(x=>msg.startsWith(x)))return {ok:false,message:msg};
   console.error("Cannot update invoice status",e);
   return {ok:false,message:"Could not save the status. Please retry or check the administrator settings."};
