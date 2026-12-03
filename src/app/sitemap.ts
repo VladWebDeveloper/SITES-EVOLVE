@@ -41,9 +41,9 @@ export default async function sitemap():Promise<MetadataRoute.Sitemap>{
   lastModified:post.publishedAt?new Date(post.publishedAt):originalDate,
   changeFrequency:"monthly" as const,priority:0.6
  }))));
- const internationalPages=["us","uk"].map(market=>({
+ const internationalPages=["us","uk","eu"].map(market=>({
   url:absoluteUrl("/en/markets/"+market),
-  lastModified:new Date("2026-11-23T08:00:00Z"),
+  lastModified:new Date(market==="eu"?"2026-12-03T00:00:00Z":"2026-11-23T08:00:00Z"),
   changeFrequency:"monthly" as const,
   priority:0.8
  }));
