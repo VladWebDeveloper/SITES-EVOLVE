@@ -1,4 +1,4 @@
-export type InternationalMarket="us"|"uk";
+export type InternationalMarket="us"|"uk"|"eu";
 
 export const internationalMarkets={
  us:{
@@ -68,6 +68,41 @@ export const internationalMarkets={
    {question:"Can you work with an existing booking system?",answer:"Often, yes. We can assess whether your current scheduling provider supports links, widgets or integrations and propose the simplest reliable option."},
    {question:"Can you help our website appear in Google UK?",answer:"We can provide technical SEO, useful page structure and performance improvements. Search rankings depend on many factors, so we never guarantee first-page positions."},
    {question:"Do you also maintain a website after launch?",answer:"Yes. Website care can include agreed updates, uptime checks, backups and technical support. We define the exact coverage and fees in the proposal."}
+  ],
+  related:"Explore custom website development for US businesses"
+ },
+ eu:{
+  code:"eu" as const,
+  region:"Europe",
+  title:"Web Development for European Small Businesses",
+  description:"Moldova-based remote web development for European small businesses. Multilingual websites, e-commerce, customer portals, technical SEO and ongoing support.",
+  eyebrow:"EUROPE / REMOTE WEB DEVELOPMENT",
+  lead:"Launch a website that speaks your customers’ language and fits your everyday workflows.",
+  introduction:"SITES EVOLVE is an independent studio based in Chișinău, Moldova. We collaborate remotely with businesses across Europe. Our Romanian, English and Russian website options can help companies present services to different audiences; additional languages are scoped separately. We start with your business requirements, not a predefined package.",
+  fitTitle:"Digital infrastructure for cross-border businesses",
+  fitDescription:"From local service companies in Romania to teams serving several European markets, the right solution should match your audience, content and operational needs.",
+  services:[
+   {title:"Multilingual websites and SEO",text:"Localised navigation and content, language-specific metadata, canonical URLs and hreflang where appropriate. We plan language versions around genuine customer needs and avoid automatically generated duplicate pages."},
+   {title:"Online shops and enquiries",text:"Clear product information, accessible mobile pages, estimate requests and integrations with your existing payment or fulfilment providers, subject to compatibility and availability."},
+   {title:"Customer portals and web applications",text:"Build practical workflows for client documents, requests, status tracking or recurring support. We agree on roles, access controls, handover and ongoing maintenance before launch."}
+  ],
+  specificsTitle:"Practical considerations for European projects",
+  specifics:[
+   {heading:"Data protection and accessibility",text:"We plan data collection, access controls, consent requirements and accessible interfaces around the agreed scope. Your legal advisers should confirm applicable privacy, consumer and accessibility obligations; technical implementation alone does not guarantee legal compliance."},
+   {heading:"Cross-border collaboration",text:"We define milestones, written estimates, project currency, review windows and communication channels. The studio operates from Moldova, not a claimed EU office."},
+   {heading:"Ownership and maintenance",text:"Agree on domain and hosting ownership, account access, backups, update responsibilities and handover documentation before starting development."}
+  ],
+  processTitle:"A transparent remote project process",
+  steps:[
+   {title:"Discuss your goals",text:"Identify languages, services, customer journeys, required integrations and the business outcomes you want to measure."},
+   {title:"Approve a written proposal",text:"Confirm deliverables, timeline, pricing currency, hosting responsibilities and review checkpoints before work starts."},
+   {title:"Build, test and hand over",text:"Review the working site, test key journeys across devices and languages, and define any continuing care plan."}
+  ],
+  faq:[
+   {question:"Can you work with businesses in Romania and other European countries?",answer:"Yes, remotely from Moldova. We discuss language, scope, project currency and overlapping working hours before making a proposal."},
+   {question:"Can you develop multilingual websites?",answer:"Yes. We plan language-specific URLs, navigation, metadata and content workflows. The number of languages and translation responsibilities are agreed in the scope."},
+   {question:"Do you guarantee GDPR compliance?",answer:"No. We can implement agreed privacy and security measures, but applicable obligations and legal documents must be reviewed with qualified advisers."},
+   {question:"Can I request maintenance for an existing website?",answer:"Yes. We review the technology, hosting, access and current issues first, then propose an appropriate care plan."}
   ],
   related:"Explore custom website development for US businesses"
  }
