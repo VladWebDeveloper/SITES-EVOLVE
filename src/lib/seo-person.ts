@@ -7,10 +7,11 @@ const image=absoluteUrl("/vlad-serbusco-founder.webp");
 const cityPhoto=absoluteUrl("/vlad-serbusco-city-fashion-week-cluj-romania.jpg");
 const dubaiPhoto=absoluteUrl("/vlad-serbusco-emirates-fashion-week-dubai.jpg");
 const about={
- en:"Vlad Serbușco is the founder of SITES EVOLVE, an independent web development studio in Chișinău, Moldova. A Business Administration student at ASEM and Vice President of its Student Senate, he combines entrepreneurship, digital technology, leadership and modeling.",
- ro:"Vlad Serbușco este fondatorul SITES EVOLVE, studio de dezvoltare web din Chișinău. Student la Business și Administrare la ASEM și vicepreședinte al Senatului Studențesc, îmbină antreprenoriatul, tehnologia, leadershipul și modelingul.",
- ru:"Влад Сербушко — основатель SITES EVOLVE, независимой веб-студии в Кишинёве. Он изучает бизнес и администрирование в ASEM и является вице-президентом Студенческого сената. Его интересы включают предпринимательство, технологии, лидерство и моделинг."
+ en:"Vlad Serbușco is a registered independent entrepreneur in Moldova and Founder & CEO of SITES EVOLVE, a web development studio in Chișinău. A Business Administration student at ASEM and Vice President of its Student Senate, he combines entrepreneurship, digital technology, leadership and modeling.",
+ ro:"Vlad Serbușco este antreprenor independent înregistrat în Republica Moldova și fondatorul și CEO-ul SITES EVOLVE, studio de dezvoltare web din Chișinău. Student la Business și Administrare la ASEM și vicepreședinte al Senatului Studențesc, îmbină antreprenoriatul, tehnologia, leadershipul și modelingul.",
+ ru:"Влад Сербушко — зарегистрированный независимый предприниматель в Республике Молдова, основатель и CEO веб-студии SITES EVOLVE в Кишинёве. Он изучает бизнес и администрирование в ASEM и является вице-президентом Студенческого сената. Его интересы включают предпринимательство, технологии, лидерство и моделинг."
 } as const;
+const founderTitle={en:"Vlad Serbușco — Independent Entrepreneur | Founder & CEO",ro:"Vlad Serbușco — Antreprenor independent | Founder & CEO",ru:"Влад Сербушко — Независимый предприниматель | Founder & CEO"} as const;
 const fashionTitle={en:"Vlad Serbușco — Fashion Model at ADI Academy",ro:"Vlad Serbușco — Fashion Model la ADI Academy",ru:"Влад Сербушко — Fashion Model в ADI Academy"} as const;
 
 export function personSchema(locale:Locale){
@@ -18,7 +19,7 @@ export function personSchema(locale:Locale){
   "@type":"Person","@id":personId,name,givenName:"Vlad",familyName:"Serbușco",alternateName:["Vlad Serbusco","Serbușco Vlad","Serbusco Vlad","Vlad Serbuşco","Serbuşco Vlad","Влад Сербушко","Сербушко Влад"],
   url:absoluteUrl(pathFor("en","founder")),
   image,description:about[locale],
-  jobTitle:["Founder & CEO of SITES EVOLVE","Fashion Model at ADI Academy"],
+  jobTitle:[locale==="ro"?"Antreprenor independent":locale==="ru"?"Независимый предприниматель":"Independent entrepreneur","Founder & CEO of SITES EVOLVE","Fashion Model at ADI Academy"],
   worksFor:[{"@id":orgId}],
   memberOf:[{"@type":"Organization",name:"ADI Academy"},{"@type":"Organization",name:"ASEM Student Senate"}],
   affiliation:{"@type":"CollegeOrUniversity",name:"Academia de Studii Economice din Moldova",url:"https://ase.md"},
@@ -31,7 +32,7 @@ export function founderSchema(locale:Locale){
  return {"@context":"https://schema.org","@graph":[
   {"@type":"Organization","@id":orgId,name:"SITES EVOLVE",url:absoluteUrl("/"),founder:{"@id":personId},logo:absoluteUrl("/brand/social-avatar.png")},
   personSchema(locale),
-  {"@type":"ProfilePage","@id":url+"#profile",url,name:name+" — Founder & CEO of SITES EVOLVE",
+  {"@type":"ProfilePage","@id":url+"#profile",url,name:founderTitle[locale],
    inLanguage:locale,description:about[locale],mainEntity:{"@id":personId},primaryImageOfPage:{"@type":"ImageObject",url:image,contentUrl:image,caption:"Vlad Serbușco — Founder & CEO of SITES EVOLVE"}}
  ]};
 }
@@ -59,4 +60,4 @@ export function journalAuthorSchema(locale:Locale, article:{slug:string;title:Re
  };
 }
 export function safeJsonLd(value:unknown){return JSON.stringify(value).replace(/</g,"\\u003c");}
-export const personalSeoCopy={about,fashionTitle};
+export const personalSeoCopy={about,founderTitle,fashionTitle};
