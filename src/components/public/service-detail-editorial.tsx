@@ -74,7 +74,8 @@ export default function ServiceDetailEditorial({locale,service}:{locale:Locale;s
  const t=guides[locale][service.id];if(!t)return null;
  const l=common[locale];
  return <section className="seo-editorial seo-service-guide" aria-label={t.title}><div className="container">
-   <div className="seo-editorial-bottom"><div className="seo-editorial-faq"><h3>{l.question}</h3><div>{t.questions.map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></div>
+   <div className="seo-editorial-head"><div><span className="seo-editorial-overline"><span/>{l.over}</span><h2>{t.title}</h2></div><p>{t.intro}</p></div>
+   <div className="seo-editorial-bottom"><div className="seo-editorial-faq"><h3>{l.question}</h3><div>{[...t.sections,...t.questions].map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></div>
    <Link className="seo-editorial-link" href={pathFor(locale,"contact")}>{l.button}<ArrowUpRight size={18}/></Link></div>
   </div></section>;
 }
