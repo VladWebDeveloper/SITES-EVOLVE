@@ -555,3 +555,6 @@ html[data-theme="light"] .future-site-shell .services-section,html[data-theme="l
 @keyframes future-cta-spark{50%{transform:translateY(11px) rotate(12deg);opacity:.75}}
 @media(max-width:700px){.future-site-shell .closing-asterisk{right:-50px;top:16%;opacity:.23}.future-site-shell .closing-asterisk svg{width:205px}}
 @media(prefers-reduced-motion:reduce){.future-site-shell .closing-asterisk svg{animation:none}}
+
+/* Reduce decorative paint and compositing work on touch-sized screens without changing desktop design. */
+@media(max-width:700px){.future-scene-aura,.future-orb-body:after,.future-orbit,.future-hero-glow{animation:none}.future-hero-glow{filter:blur(65px)}.future-scene-aura{filter:blur(36px)}}
