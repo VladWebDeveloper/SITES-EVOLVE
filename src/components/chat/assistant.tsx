@@ -1,7 +1,8 @@
 "use client";
 import {useEffect,useRef,useState} from "react";
 import {X,Send,Sparkles,ShieldCheck,MessageCircle,RotateCcw} from "lucide-react";
-import ReactMarkdown from "react-markdown";
+import dynamic from "next/dynamic";
+const ReactMarkdown=dynamic(()=>import("react-markdown"),{ssr:false,loading:()=>null});
 import type {Locale} from "@/lib/site";
 type Message={role:"assistant"|"user";text:string};
 type Mode="ai"|"knowledge-base"|"unavailable"|null;
