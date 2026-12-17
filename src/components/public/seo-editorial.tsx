@@ -345,8 +345,9 @@ const content:Record<Locale,Record<Kind,Editorial>>={
 export default function SeoEditorial({locale,kind}:{locale:Locale;kind:Kind}){
  const t=content[locale][kind];
  return <section className={"seo-editorial seo-editorial-"+kind} aria-label={t.title}><div className="container">
+  <div className="seo-editorial-head"><div><span className="seo-editorial-overline"><span/>{t.over}</span><h2>{t.title}</h2></div><p>{t.intro}</p></div>
   <div className="seo-editorial-bottom">
-   <div className="seo-editorial-faq"><h3>{t.faqTitle}</h3><div>{t.faq.map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></div>
+   <div className="seo-editorial-faq"><h3>{t.faqTitle}</h3><div>{[...t.points,...t.faq].map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></div>
    <Link href={pathFor(locale,t.actionPath)} className="seo-editorial-link">{t.action}<ArrowUpRight size={18} aria-hidden="true"/></Link>
   </div>
  </div></section>;
